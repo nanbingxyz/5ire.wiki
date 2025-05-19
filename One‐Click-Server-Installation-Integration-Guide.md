@@ -1,3 +1,5 @@
+https://github.com/user-attachments/assets/2592ca74-6386-4cbd-b0a1-b8b6bd035ca1
+
 Starting from v0.10.2, 5ire supports triggering tool installations via the following protocol:  
 
 ```
@@ -39,11 +41,6 @@ A valid server configuration **must** include:
   "args": ["blender-mcp"]
 }
 ```
-
-https://github.com/user-attachments/assets/2592ca74-6386-4cbd-b0a1-b8b6bd035ca1
-
-
-
 ---
 
 ### Dynamic Parameters  
